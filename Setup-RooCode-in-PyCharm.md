@@ -6,7 +6,7 @@ RunVSAgent allows RooCode to execute and analyze your code directly inside PyCha
 ---
 
 ## Prerequisites
-Before you begin, make sure you hav working installation of **PyCharm**
+Before you begin, make sure you have working installation of **PyCharm**
 
 ---
 

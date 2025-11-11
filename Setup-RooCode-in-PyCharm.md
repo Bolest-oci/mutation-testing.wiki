@@ -39,8 +39,6 @@ You can install the plugin in **two different ways** — from the Marketplace or
 4. Wait for the installation to complete  
 5. Restart PyCharm when prompted
 
-✅ Done! RunVSAgent is now installed and ready to use.
-
 ---
 
 ### Install from Disk
@@ -56,4 +54,6 @@ If the Marketplace method doesn’t work or you prefer to install manually:
 6. Click **OK** and restart PyCharm when prompted
 
 ---
+
+✅ Done! RunVSAgent is now installed and ready to use.
 

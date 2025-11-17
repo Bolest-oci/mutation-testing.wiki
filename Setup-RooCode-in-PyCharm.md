@@ -90,7 +90,7 @@ RunVSAgent is now installed and ready to use.
 1. Select your LLM provider and insert your own API key.
 2. Save
 
-In case you do not have your own API key, use tutorial below:
+In case you do not have your own API key, you can use this tutorial:
 https://github.com/Bolest-oci/mutation-testing/issues/10
 
 ---

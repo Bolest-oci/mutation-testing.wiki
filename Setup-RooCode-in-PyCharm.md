@@ -54,6 +54,5 @@ If the Marketplace method doesn’t work or you prefer to install manually:
 6. Click **OK** and restart PyCharm when prompted
 
 ---
-
-✅ Done! RunVSAgent is now installed and ready to use.
-
+RunVSAgent is now installed and ready to use.
+---

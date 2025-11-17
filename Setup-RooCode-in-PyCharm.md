@@ -54,15 +54,14 @@ If the Marketplace method doesn’t work or you prefer to install manually:
 6. Click **OK** and restart PyCharm when prompted
 
 ---
+
 RunVSAgent is now installed and ready to use.
----
 
 
-# Adding RooCode to RunVSAgent
+# ─────────────────────────────────────────────
+# **Part 2: Adding RooCode to RunVSAgent**
+# ─────────────────────────────────────────────
 
-How to connect **RooCode** to the **RunVSAgent** plugin.
-
----
 
 ## Step 1: Open RunVSAgent in PyCharm
 
@@ -88,17 +87,11 @@ How to connect **RooCode** to the **RunVSAgent** plugin.
 
 ## Step 4: Enter Your RooCode API Key
 
-1. Go to your RooCode Dashboard and copy your **API Key**.
-2. Paste the API key into the **API Key** field inside the RunVSAgent configuration window.
+1. Select your LLM provider and insert your own API key.
+2. Save
 
 ---
 
-## Step 5: Save the Agent
-
-1. Click **Save** or **Connect**.
-2. RooCode will now appear in your agent list inside RunVSAgent.
-
----
 
 ## Done!
 

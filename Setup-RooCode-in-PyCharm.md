@@ -58,9 +58,9 @@ If the Marketplace method doesn’t work or you prefer to install manually:
 RunVSAgent is now installed and ready to use.
 
 
-# ─────────────────────────────────────────────
+
 # **Part 2: Adding RooCode to RunVSAgent**
-# ─────────────────────────────────────────────
+
 
 
 ## Step 1: Open RunVSAgent in PyCharm
